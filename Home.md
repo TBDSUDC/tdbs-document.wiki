@@ -2,7 +2,7 @@
 腾讯大数据处理套件（Tencent Big Data Suite，TBDS）是基于腾讯多年海量数据处理经验，对外提供的可靠、安全、易用的大数据处理平台。
 ## 开发手册
 
-* [开发环境准备](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [开发环境准备](https://github.com/TBDSUDC/tdbs-document/wiki/%E5%87%86%E5%A4%87%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
 * [TBDS开发必读](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [开发指导手册](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [开发案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
