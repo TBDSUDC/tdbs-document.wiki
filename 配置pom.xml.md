@@ -4,7 +4,7 @@
 
 tbds的包是放在公网：https://tbdsrepo.cloud.tencent.com/repository/tbds/   所以pom文件需要引入此库。
 
-!1563347227594](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1563347227594.png)
+![1563347227594](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1563347227594.png)
 
 ```xml
 <repositories>
