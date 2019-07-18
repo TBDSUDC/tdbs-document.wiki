@@ -9,16 +9,16 @@
 * [创建项目](https://github.com/TBDSUDC/tdbs-document/wiki/%E5%88%9B%E5%BB%BA%E9%A1%B9%E7%9B%AE)
 * [配置pom.xml](https://github.com/TBDSUDC/tdbs-document/wiki/%E9%85%8D%E7%BD%AEpom.xml)
 #### 开发案例
-* **案例案例DEMO**
-    * [Most common tasks](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#most-common-tasks)
-    * [Cache](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#cache)
-    * [Downloader](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#downloader)
-    * [Processor](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#processor)
-    * [Serializer](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#serializer)
-    * [Prefetch](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#prefetch)
-    * [ImageDataProvider](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#prefetch)
-    * [Indicator](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#indicator)
-    * [Other Options](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#other-options)
-    * [Animated Images](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#animated-images)
-    * [Performance Tips](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#performance-tips)
+* **数据接入**
+    * [TDBus接收接入案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#most-common-tasks)
+    * [Hippo数据接入案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#cache)
+    * [Kafka数据接入案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#downloader)
+* **离线计算**
+    * [hiveserver2做数据清洗案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#serializer)
+    * [spark-sql离线计算案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#other-options)
+    * [HDFS日常操作案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#prefetch)
+    * [MR程序处理数据案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#prefetch)
+* **实时计算**
+    * [spark-streaming消费kafka数据案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#indicator)
+    * [Flink消费kafka数据案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#animated-images)
 * [联系我们](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
