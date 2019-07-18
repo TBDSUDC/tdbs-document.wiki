@@ -9,7 +9,7 @@
 * [创建项目](https://github.com/TBDSUDC/tdbs-document/wiki/%E5%88%9B%E5%BB%BA%E9%A1%B9%E7%9B%AE)
 * [配置pom.xml](https://github.com/TBDSUDC/tdbs-document/wiki/%E9%85%8D%E7%BD%AEpom.xml)
 #### 开发案例
-* [开发案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [案例案例DEMO]
     * [Most common tasks](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#most-common-tasks)
     * [Cache](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#cache)
     * [Downloader](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#downloader)
