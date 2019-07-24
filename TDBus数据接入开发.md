@@ -22,9 +22,9 @@
 
    点击“数据接入”，然后创建接入连接。bid和tid的示例如下（bid对应业务接入，tid对应接入下的接口），**业务接入的责任人默认拥有该BID的Bus生产权限**，非责任人需进行手动授权。
 
-   ![1563437198253](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1563437198253.png)
+   ![1563437198253](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1563437198253.png)
 
-   ![1563437209666](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1563437209666.png)
+   ![1563437209666](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1563437209666.png)
 
    
 
