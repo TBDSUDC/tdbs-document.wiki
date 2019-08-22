@@ -6,7 +6,7 @@
 #### TBDS开发必读
 * [TBDS开发必读](https://github.com/TBDSUDC/tdbs-document/wiki/TBDS%E5%BC%80%E5%8F%91%E5%89%8D%E5%BF%85%E8%AF%BB)
 #### 创建项目
-* [创建项目](https://github.com/TBDSUDC/tdbs-document/wiki/%E5%88%9B%E5%BB%BA%E9%A1%B9%E7%9B%AE)
+* [创建项目](https://github.com/TBDSUDC/tdbs-document/wiki/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAmaven%E9%A1%B9%E7%9B%AE)
 * [配置pom.xml](https://github.com/TBDSUDC/tdbs-document/wiki/%E9%85%8D%E7%BD%AEpom.xml)
 #### 开发案例
 * **数据接入**
