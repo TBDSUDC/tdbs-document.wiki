@@ -73,4 +73,5 @@ public class HiveDemo {
 ```
 ### Demo下载（推荐使用HA高可用连接方式）
 [Hiveserver2-高可用，通过ZK连接](https://github.com/TBDSUDC/TBDSDemo/tree/master/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F/hive%20jdbc-%E5%88%A9%E7%94%A8zk%E8%BF%9E%E6%8E%A5hive%E7%A4%BA%E4%BE%8B)
+
 [Hiveserver2-jdbc直接连接。](https://github.com/TBDSUDC/TBDSDemo/tree/master/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F/hive%20jdbc%E7%A4%BA%E4%BE%8B)
