@@ -14,15 +14,15 @@
 
 ### 登录TBDS的portal界面创建hippo的topic
 
-![1565939130814](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1565939130814.png)
+![1565939130814](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1565939130814.png)
 
-![1565939191328](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1565939191328.png)
+![1565939191328](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1565939191328.png)
 
 ### 然后计入消费申请，需要创建Hippo的消费组
 
-![1565939241772](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1565939241772.png)
+![1565939241772](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1565939241772.png)
 
-![1565939255606](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1565939255606.png)
+![1565939255606](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1565939255606.png)
 
 
 
