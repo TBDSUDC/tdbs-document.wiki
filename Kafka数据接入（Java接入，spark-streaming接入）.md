@@ -106,5 +106,5 @@
 ### 代码demo
 [下载demo案例，java消费kafka](https://github.com/TBDSUDC/TBDSDemo/tree/master/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F/Kafka%20java%E6%8E%A5%E5%8F%A3%E6%A1%88%E4%BE%8B/TBDS%E8%AE%A4%E8%AF%81)
 
-[下载demo案例，spark streaming消费kafka]
-(https://github.com/TBDSUDC/TBDSDemo/tree/master/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F/spark-streaming%E6%B6%88%E8%B4%B9kafka%E7%A4%BA%E4%BE%8B)
+
+[下载demo案例，spark streaming消费kafka](https://github.com/TBDSUDC/TBDSDemo/tree/master/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%E9%9C%80%E8%A6%81%E7%94%A8%E5%88%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F/spark-streaming%E6%B6%88%E8%B4%B9kafka%E7%A4%BA%E4%BE%8B)
