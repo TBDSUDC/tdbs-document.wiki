@@ -16,8 +16,6 @@
 
 ![1565939130814](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1565939130814.png)
 
-
-
 ![1565939191328](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1565939191328.png)
 
 ### 然后计入消费申请，需要创建Hippo的消费组
