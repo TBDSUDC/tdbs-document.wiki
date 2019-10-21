@@ -16,8 +16,6 @@
 * **数据处理**
     * [hiveserver2做数据清洗案例](https://github.com/TBDSUDC/tdbs-document/wiki/hiveserver2%E5%81%9A%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E6%A1%88%E4%BE%8B)
     * [HDFS日常操作案例](https://github.com/TBDSUDC/tdbs-document/wiki/HDFS%E6%95%B0%E6%8D%AE%E8%AE%BF%E9%97%AE)
-    * [spark-sql离线计算案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#other-options)
-    * [MR程序处理数据案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#prefetch)
 * **实时计算**
     * [spark-streaming消费TBDS-Kafka数据案例](https://github.com/TBDSUDC/tdbs-document/wiki/Spark-streaming%E6%B6%88%E8%B4%B9TBDS-kafka%E4%BB%A3%E7%A0%81%E8%AE%B2%E8%A7%A3)
     * [spark-streaming消费Apache-kafka案例](https://github.com/TBDSUDC/tdbs-document/wiki/Spark%E6%B6%88%E8%B4%B9Apache-kafka%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B)
