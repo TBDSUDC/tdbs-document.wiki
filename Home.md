@@ -11,7 +11,7 @@
 #### 开发案例
 * **数据接入**
     * [TDBus接收接入案例-TBDS411版本](https://github.com/TBDSUDC/tdbs-document/wiki/TDBus%E6%95%B0%E6%8D%AE%E6%8E%A5%E5%85%A5%E5%BC%80%E5%8F%91)
-    * [Hippo数据接入案例](https://github.com/TBDSUDC/tdbs-document/wiki/Hippo%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91)
+    * [Hippo数据接入案例:分生产者和消费组](https://github.com/TBDSUDC/tdbs-document/wiki/Hippo%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91)
     * [Kafka数据加入](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#downloader)
 * **离线数据处理**
     * [hiveserver2做数据清洗案例](https://github.com/TBDSUDC/tdbs-document/wiki/hiveserver2%E5%81%9A%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E6%A1%88%E4%BE%8B)
