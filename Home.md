@@ -20,5 +20,4 @@
     * [MR程序处理数据案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#prefetch)
 * **实时计算**
     * [spark-streaming消费kafka数据案例](https://github.com/TBDSUDC/tdbs-document/wiki/Spark-streaming%E6%B6%88%E8%B4%B9TBDS-kafka%E4%BB%A3%E7%A0%81%E8%AE%B2%E8%A7%A3)
-    * [Flink消费kafka数据案例](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#animated-images)
-* [联系我们](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [Flink消费Tube数据案例](https://github.com/TBDSUDC/tdbs-document/wiki/Flink%E6%B6%88%E8%B4%B9tube%E7%9A%84%E7%A4%BA%E4%BE%8B)
