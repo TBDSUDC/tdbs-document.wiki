@@ -255,7 +255,7 @@ public class KafkaSourceDemo {
 
 ### 构建完成编译代码
 
-![1572243164545](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243164545.png)
+![1572243164545](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243164545.png)
 
 编译好的包放在：
 
