@@ -2,7 +2,7 @@
 
 ### 获取kafka的tbds的认证信息
 
-![1572242819010](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572242819010.png)
+![1572242819010](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572242819010.png)
 
 SecretId：认证的Id值
 
@@ -259,24 +259,24 @@ public class KafkaSourceDemo {
 
 编译好的包放在：
 
-![1572243201127](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243201127.png)
+![1572243201127](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243201127.png)
 
 ### 提交jar包
 
 1. 登录TBDS实时计算页面，然后点击“创建应用”
 
-   ![1572243290857](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243290857.png)
+   ![1572243290857](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243290857.png)
 
 2. 填写实时任务相关的信息和运行资源信息
 
-   ![1572243337864](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243337864.png)
+   ![1572243337864](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243337864.png)
 
 3. 选择jar上传
 
-   ![1572243381246](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243381246.png)4. 上传jar包和填写主类
+   ![1572243381246](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243381246.png)4. 上传jar包和填写主类
 
-   ![1572243432007](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243432007.png)
+   ![1572243432007](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243432007.png)
 
 5. 审批完成以后运行代码
 
-   ![1572243479804](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1572243479804.png)
+   ![1572243479804](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243479804.png)
