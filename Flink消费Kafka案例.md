@@ -47,7 +47,6 @@ bin/kafka-topics.sh --create --zookeeper tbds-****:2181 --replication-factor 1 -
             <id>data-respository</id>
             <name>data-repo</name>
             <url>https://tbdsrepo.cloud.tencent.com/repository/tbds/</url>
-<!--            <url>http://10.125.34.34/repository/tbds/</url>-->
             <releases>
                 <enabled>false</enabled>
                 <updatePolicy>never</updatePolicy>
@@ -200,9 +199,9 @@ public class KafkaSourceDemo {
     //测试的topic的名字
     private static  final String TEST_TOPIC="testflinktopic";
     //zookeeper的地址
-    private static final String ZK_ADDRESS="tbds-172-16-0-2:2181";
+    private static final String ZK_ADDRESS="tbds-17****:2181";
     //Kafka的地址
-    private static final String KAFKA_ADDRESS="tbds-172-16-0-15:6667";
+    private static final String KAFKA_ADDRESS="tbds-172*****5:6667";
     //认证信息的id和key
     private static final String  SECURRE_ID="053OGS4u6SNM8PN5Wew5lVMWFCJ6K85W4STm";
     private static final String SECURRE_KEY="8qFXU89OxcLwdpzBsekhQPuLrk1hssKF";
