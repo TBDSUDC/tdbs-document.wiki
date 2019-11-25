@@ -94,3 +94,6 @@ object SparkAndKafkaDemo {
 ### 查看yarn的日志，数据是否打印
 
 ![1571397752192](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1571397752192.png)
+
+### 代码
+https://github.com/TBDSUDC/TBDSDemo/tree/master/%E4%BD%BF%E7%94%A8TBDS%20maven%E5%BC%80%E5%8F%91%E6%A1%88%E4%BE%8B/kafkademo
