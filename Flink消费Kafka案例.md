@@ -279,3 +279,5 @@ public class KafkaSourceDemo {
 5. 审批完成以后运行代码
 
    ![1572243479804](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1572243479804.png)
+### 开发demo下载地址
+https://github.com/TBDSUDC/TBDSDemo/tree/master/%E4%BD%BF%E7%94%A8TBDS%20maven%E5%BC%80%E5%8F%91%E6%A1%88%E4%BE%8B/flinkkafkademo
