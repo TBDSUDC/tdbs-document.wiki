@@ -281,3 +281,6 @@ public class TubeSource extends RichParallelSourceFunction<String> {
     }
 }
 ```
+
+### 代码
+https://github.com/TBDSUDC/TBDSDemo/tree/master/%E4%BD%BF%E7%94%A8TBDS%20maven%E5%BC%80%E5%8F%91%E6%A1%88%E4%BE%8B/flink-tube
