@@ -199,12 +199,12 @@ public class KafkaSourceDemo {
     //测试的topic的名字
     private static  final String TEST_TOPIC="testflinktopic";
     //zookeeper的地址
-    private static final String ZK_ADDRESS="tbds-17****:2181";
+    private static final String ZK_ADDRESS="*********:2181";
     //Kafka的地址
-    private static final String KAFKA_ADDRESS="tbds-172*****5:6667";
+    private static final String KAFKA_ADDRESS="*********:6667";
     //认证信息的id和key
-    private static final String  SECURRE_ID="053OGS4u6SNM8PN5Wew5lVMWFCJ6K85W4STm";
-    private static final String SECURRE_KEY="8qFXU89OxcLwdpzBsekhQPuLrk1hssKF";
+    private static final String  SECURRE_ID="*********";
+    private static final String SECURRE_KEY="*********";
 
 
     public static void main(String[] args) throws Exception{
