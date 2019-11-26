@@ -59,7 +59,7 @@ import java.util.HashMap;
        *    1. 此消费组需要在tbds界面进行预先申请，审批等等
        *    2. 此消费组的用户需要有此tube的topic的访问权限
        */
-      map.put("tube.consumer.group", "CCTV_xxxxxxxxxP_Sxxxxx_b_omg_vidxxxx");
+      map.put("tube.consumer.group", "xxxx_xxxxxxxxxP_Sxxxxx_b_omg_vidxxxx");
       //消费的用户名
       map.put("tube.consumer.username", "saxxxxxxx");
       //用户的security_id使用tube模块对应的id
