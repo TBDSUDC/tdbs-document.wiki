@@ -73,7 +73,7 @@ object SparkAndKafkaDemo {
 
 ### 编译和打包
 
-![1571397526564](C:\Users\danielmou\AppData\Roaming\Typora\typora-user-images\1571397526564.png)
+![1571397526564](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1571397526564.png)
 
 
 
