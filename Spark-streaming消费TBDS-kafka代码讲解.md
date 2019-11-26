@@ -16,9 +16,9 @@
 
   echo "sasl.mechanism=TBDS" >> /opt/client_tbds.properties
 
-  echo "sasl.tbds.secure.id=dfksPsVdEarSjxxx1k5" >> /opt/client_tbds.properties
+  echo "sasl.tbds.secure.id=dfksxxxxxxxxxx1k5" >> /opt/client_tbds.properties
 
-  echo "sasl.tbds.secure.key=eU3HwVAi9Vvxxxxx" >> /opt/client_tbds.properties
+  echo "sasl.tbds.secure.key=eU3xxxxxxvxxxxx" >> /opt/client_tbds.properties
 
   echo "group.id=testgroup" >> /opt/client_tbds.properties
 
@@ -26,7 +26,7 @@
 
   cd /data/bigdata/tbds/usr/hdp/2.2.0.0-2041/kafka/bin
 
-  ./kafka-topics.sh --create --zookeeper tbds-10-3-0-13:2181,tbds-10-3-0-17:2181,tbds-10-3-0-7:2181 --replication-factor 3 --partitions 2 --topic web_click_topic
+  ./kafka-topics.sh --create --zookeeper **.**.**:2181 --replication-factor 3 --partitions 2 --topic web_click_topic
 
   ./kafka-topics.sh --describe --topic web_click_topic --zookeeper tbds-10-3-0-13:2181
 
@@ -67,7 +67,7 @@
       /**定义程序运行的名称**/
       val appName = "sparkKafkaDemo";
       val groupId = "test_group"
-      val brokers = "172.16.16.9:6667";
+      val brokers = "172.xxxxxx:6667";
       /**初始化spark conf的信息，采用本地运行模式**/
       val sparkConf = new SparkConf().setAppName(appName);
       val sc = new StreamingContext(sparkConf,Seconds(5));
@@ -85,8 +85,8 @@
         "enable.auto.commit" -> (true: java.lang.Boolean),
         "security.protocol" -> "SASL_TBDS",
         "sasl.mechanism" -> "TBDS",
-        "sasl.tbds.secure.id" -> "cRE5hQa2mUiKBrZ3V2tj2T8ab4owReLRdB5p",
-        "sasl.tbds.secure.key" -> "27GOsG4sPPxhdgv5t1wgdqnuCW4bNUmz"
+        "sasl.tbds.secure.id" -> "cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "sasl.tbds.secure.key" -> "27GOxxxxxxxxxxxxxxxxxxxxxxxx"
       )
   
       //定义消费者，忽略offset的设置了哈
