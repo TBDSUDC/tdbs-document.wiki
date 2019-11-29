@@ -20,5 +20,7 @@
 ![1563346911999](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1563346911999.png)
 **项目创建完成**
 ![create_project](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/create_project.png)
-完成。
+
+### 一个Maven 项目创建完成，现在可以开始coding啦
+
 
