@@ -2,7 +2,7 @@
 
 开发的过程中经常会发现版本冲突或者不兼容的情况出现，虽然TBDS兼容开源的组件，但是一线的实践经验告诉我们用TBDS对应的版本进行导入，会让你的开发更加顺畅。
 
-tbds的包是放在公网：https://tbdsrepo.cloud.tencent.com/repository/tbds/   所以pom文件需要引入此库。
+tbds的包是放在公网：https://tbdsrepo.cloud.tencent.com/repository/tbds/   所以pom文件需要引入此库。（注：当前有部分jar包可能在maven公网库中不存在，如有发现，请发邮件到danielmou@tencent.com，到时候我们会进行jar包补全。）
 
 ![1563347227594](https://github.com/TBDSUDC/tdbs-document/blob/master/typora-user-images/1563347227594.png)
 
